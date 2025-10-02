@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-10">
+    <nav class="container mx-auto flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-indigo-600">Indhagod</h1>
+      <div class="flex items-center gap-6">
+        <a href="#" class="hover:text-indigo-600">Home</a>
+        <a href="#" class="hover:text-indigo-600">Products</a>
+        <a href="#" class="hover:text-indigo-600">Contact</a>
+        <div class="relative">
+          <svg xmlns="http://www.w3.org/2000/svg" 
+               class="h-7 w-7 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+             d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9h14l-2-9M10 21h4"/>
+          </svg>
+          <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Section -->
+  <main class="container mx-auto p-6">
+    <h2 class="text-3xl font-semibold mb-6 text-center">Our Products</h2>
+    <section class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+      <!-- Product Card -->
+      <article class="bg-white rounded-xl shadow p-4 flex flex-col">
+        <img src="https://i.pinimg.com/736x/68/6a/54/686a5426d94aab76a17a42b6963b1d58.jpg" alt="Product 1" class="rounded-md mb-4 object-cover h-44 w-full">
+        <h3 class="font-semibold">Creatine Usn</h3>
+        <p class="text-gray-600 grow">jirkaaga waxa uu ka dhigayaa mid awood badan</p>
+        <div class="mt-4 flex items-center justify-between">
+          <span class="font-bold">$60.00</span>
+          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="1" data-name="Product 1" data-price="12">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="bg-white rounded-xl shadow p-4 flex flex-col">
+        <img src="https://i.pinimg.com/1200x/51/85/71/518571ba8e2b46259723ae121b0d4c4a.jpg" alt="Product 2" class="rounded-md mb-4 object-cover h-44 w-full">
+        <h3 class="font-semibold">Creatine monohydrate</h3>
+        <p class="text-gray-600 grow">jirkaaga ayuu biyo gelinayaa.</p>
+        <div class="mt-4 flex items-center justify-between">
+          <span class="font-bold">$30.00</span>
+          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="2" data-name="Product 2" data-price="20">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="bg-white rounded-xl shadow p-4 flex flex-col">
+        <img src="https://i.pinimg.com/1200x/20/f0/6d/20f06d03b6fedc34583d6af5fae57789.jpg" alt="Product 3" class="rounded-md mb-4 object-cover h-44 w-full">
+        <h3 class="font-semibold">Mass Tech</h3>
+        <p class="text-gray-600 grow">qofka caatada ah ayuu aad u anafacyaa waxa uuna jirkaaga siinaya fat</p>
+        <div class="mt-4 flex items-center justify-between">
+          <span class="font-bold">$80.00</span>
+          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="3" data-name="Product 3" data-price="8">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="bg-white rounded-xl shadow p-4 flex flex-col">
+        <img src="https://i.pinimg.com/1200x/b5/56/e5/b556e55be2a36ebcf0dfe1c8a9045a9c.jpg" alt="Product 4" class="rounded-md mb-4 object-cover h-44 w-full">
+        <h3 class="font-semibold">Whey protein</h3>
+        <p class="text-gray-600 grow">awood aad u badan ayuu ku siinayaa</p>
+        <div class="mt-4 flex items-center justify-between">
+          <span class="font-bold">100.00</span>
+          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="4" data-name="Product 4" data-price="15">Add to Cart</button>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+    <p>&copy; 2025 Indhagod. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
