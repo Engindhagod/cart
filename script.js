@@ -47,3 +47,4 @@ function updateCart() {
   totalPriceEl.textContent = `$${totalPrice.toFixed(2)}`;
   cartCount.textContent = cart.length;
 }
+
