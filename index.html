@@ -18,10 +18,10 @@
         <a href="#" class="hover:text-indigo-600">Products</a>
         <a href="#" class="hover:text-indigo-600">Contact</a>
         <div class="relative">
-          <svg xmlns="http://www.w3.org/2000/svg" 
-               class="h-7 w-7 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg xmlns="http://www.w3.org/2000/svg"
+                class="h-7 w-7 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-             d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9h14l-2-9M10 21h4"/>
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2 9h14l-2-9M10 21h4"/>
           </svg>
           <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
         </div>
@@ -34,25 +34,35 @@
     <h2 class="text-3xl font-semibold mb-6 text-center">Our Products</h2>
     <section class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
 
-      <!-- Product Card -->
+      <!-- Product Card 1 -->
       <article class="bg-white rounded-xl shadow p-4 flex flex-col">
         <img src="https://i.pinimg.com/736x/68/6a/54/686a5426d94aab76a17a42b6963b1d58.jpg" alt="Product 1" class="rounded-md mb-4 object-cover h-44 w-full">
         <h3 class="font-semibold">Creatine Usn</h3>
         <p class="text-gray-600 grow">jirkaaga waxa uu ka dhigayaa mid awood badan</p>
         <div class="mt-4 flex items-center justify-between">
           <span class="font-bold">$60.00</span>
-          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="1" data-name="Product 1" data-price="12">Add to Cart</button>
+          <div class="flex gap-2">
+            <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white"
+              data-id="1" data-name="Creatine Usn" data-price="60">Add</button>
+            <button class="remove-from-cart px-3 py-1 rounded-md bg-red-600 text-white"
+              data-id="1">Remove</button>
+          </div>
         </div>
       </article>
 
       <!-- Product 2 -->
       <article class="bg-white rounded-xl shadow p-4 flex flex-col">
         <img src="https://i.pinimg.com/1200x/51/85/71/518571ba8e2b46259723ae121b0d4c4a.jpg" alt="Product 2" class="rounded-md mb-4 object-cover h-44 w-full">
-        <h3 class="font-semibold">Creatine monohydrate</h3>
+        <h3 class="font-semibold">Creatine Monohydrate</h3>
         <p class="text-gray-600 grow">jirkaaga ayuu biyo gelinayaa.</p>
         <div class="mt-4 flex items-center justify-between">
           <span class="font-bold">$30.00</span>
-          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="2" data-name="Product 2" data-price="20">Add to Cart</button>
+          <div class="flex gap-2">
+            <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white"
+              data-id="2" data-name="Creatine Monohydrate" data-price="30">Add</button>
+            <button class="remove-from-cart px-3 py-1 rounded-md bg-red-600 text-white"
+              data-id="2">Remove</button>
+          </div>
         </div>
       </article>
 
@@ -63,21 +73,40 @@
         <p class="text-gray-600 grow">qofka caatada ah ayuu aad u anafacyaa waxa uuna jirkaaga siinaya fat</p>
         <div class="mt-4 flex items-center justify-between">
           <span class="font-bold">$80.00</span>
-          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="3" data-name="Product 3" data-price="8">Add to Cart</button>
+          <div class="flex gap-2">
+            <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white"
+              data-id="3" data-name="Mass Tech" data-price="80">Add</button>
+            <button class="remove-from-cart px-3 py-1 rounded-md bg-red-600 text-white"
+              data-id="3">Remove</button>
+          </div>
         </div>
       </article>
 
       <!-- Product 4 -->
       <article class="bg-white rounded-xl shadow p-4 flex flex-col">
         <img src="https://i.pinimg.com/1200x/b5/56/e5/b556e55be2a36ebcf0dfe1c8a9045a9c.jpg" alt="Product 4" class="rounded-md mb-4 object-cover h-44 w-full">
-        <h3 class="font-semibold">Whey protein</h3>
+        <h3 class="font-semibold">Whey Protein</h3>
         <p class="text-gray-600 grow">awood aad u badan ayuu ku siinayaa</p>
         <div class="mt-4 flex items-center justify-between">
-          <span class="font-bold">100.00</span>
-          <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white" data-id="4" data-name="Product 4" data-price="15">Add to Cart</button>
+          <span class="font-bold">$100.00</span>
+          <div class="flex gap-2">
+            <button class="add-to-cart px-3 py-1 rounded-md bg-indigo-600 text-white"
+              data-id="4" data-name="Whey Protein" data-price="100">Add</button>
+            <button class="remove-from-cart px-3 py-1 rounded-md bg-red-600 text-white"
+              data-id="4">Remove</button>
+          </div>
         </div>
       </article>
+    </section>
 
+    <!-- Cart Section -->
+    <section class="mt-10 bg-white p-6 rounded-xl shadow">
+      <h2 class="text-2xl font-semibold mb-4">🛒 Your Cart</h2>
+      <ul id="cart-items" class="space-y-3"></ul>
+      <div class="flex justify-between mt-4 text-lg font-bold">
+        <span>Total:</span>
+        <span id="total-price">$0.00</span>
+      </div>
     </section>
   </main>
 
